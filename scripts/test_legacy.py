@@ -9,6 +9,7 @@ Usage :
 =============================================================
 """
 
+import os
 import sys
 import json
 import textwrap
@@ -16,13 +17,14 @@ import numpy as np
 import joblib
 
 # ── Chemins ────────────────────────────────────────────────
-MODELS_DIR   = "models"
-PATH_SVM     = f"{MODELS_DIR}/svm_final.pkl"
-PATH_XGB     = f"{MODELS_DIR}/xgboost_backup.pkl"
-PATH_DT      = f"{MODELS_DIR}/decision_tree.pkl"
-PATH_MLP     = f"{MODELS_DIR}/mlp_model.pkl"
-PATH_LE      = f"{MODELS_DIR}/label_encoder.pkl"
-PATH_META    = f"{MODELS_DIR}/metadata.json"
+BASE_DIR     = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+MODELS_DIR   = os.path.join(BASE_DIR, "models")
+PATH_SVM     = os.path.join(MODELS_DIR, "svm_final.pkl")
+PATH_XGB     = os.path.join(MODELS_DIR, "xgboost_backup.pkl")
+PATH_DT      = os.path.join(MODELS_DIR, "decision_tree.pkl")
+PATH_MLP     = os.path.join(MODELS_DIR, "mlp_model.pkl")
+PATH_LE      = os.path.join(MODELS_DIR, "label_encoder.pkl")
+PATH_META    = os.path.join(MODELS_DIR, "metadata.json")
 
 # ── Couleurs ANSI ──────────────────────────────────────────
 G   = "\033[92m"

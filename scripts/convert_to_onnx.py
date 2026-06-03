@@ -17,7 +17,9 @@ import numpy as np
 import joblib
 import onnxruntime as rt
 
-OUTPUT_DIR = "models"
+# ── Chemins ────────────────────────────────────────────────
+BASE_DIR     = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUTPUT_DIR   = os.path.join(BASE_DIR, "models")
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 print("=" * 55)
