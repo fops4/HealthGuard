@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+seaborn
+joblib
+scikit-learn
+xgboost
+onnxruntime
+onnxmltools
+skl2onnx
